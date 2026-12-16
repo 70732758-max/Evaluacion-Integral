@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog - Café Aroma Andino</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <!-- NAVBAR igual que en las otras -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">
+        <i class="bi bi-cup-hot-fill text-danger"></i> Aroma Andino
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menuPrincipal">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+          <li class="nav-item"><a class="nav-link" href="tienda.html">Tienda</a></li>
+          <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+          <li class="nav-item"><a class="nav-link active fw-bold" href="blog.html">Blog</a></li>
+          <li class="nav-item"><a class="nav-link" href="noticias.html">Noticias</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- TÍTULO -->
+  <section class="container text-center py-4">
+    <h1 class="fw-bold">NUESTRO BLOG</h1>
+    <p class="text-muted">Aprende, descubre y enamórate más del café con cada historia.</p>
+  </section>
+
+  <div class="container pb-5">
+    <div class="row g-4">
+
+      <!-- ============ COLUMNA IZQUIERDA: ARTÍCULOS ============ -->
+      <!-- col-lg-8 = parte grande -->
+      <div class="col-lg-8">
+
+        <!-- CARD HORIZONTAL 1 -->
+        <!-- row g-0 = fila sin espacios para que foto y texto queden pegados -->
+        <div class="card mb-4 shadow-sm">
+          <div class="row g-0">
+            <!-- Foto izquierda -->
+            <div class="col-md-4">
+              <img src="img/Cómo preparar un buen café en casa sin tener cafetera.jpg" class="img-fluid rounded-start img-blog" alt="Cómo preparar café">
+            </div>
+            <!-- Texto derecha -->
+            <div class="col-md-8">
+              <div class="card-body">
+                <span class="badge bg-warning text-dark">Guía</span>
+                <h5 class="card-title mt-2">Cómo preparar un buen café en casa sin tener cafetera</h5>
+                <p class="card-text small text-muted">No necesitas máquinas caras. Con una prensa francesa o un filtrado simple puedes lograr un café increíble, te explicamos paso a paso.</p>
+                <p class="card-text"><small class="text-muted"><i class="bi bi-calendar"></i> 10 de diciembre 2026 - Por Sofía Mendoza</small></p>
+                <a href="#" class="btn btn-cafe btn-sm">Leer más</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD HORIZONTAL 2 -->
+        <div class="card mb-4 shadow-sm">
+          <div class="row g-0">
+            <div class="col-md-4">
+              <img src="img/El café de Cusco por qué es tan especial.jpg" class="img-fluid rounded-start img-blog" alt="Origen Cusco">
+            </div>
+            <div class="col-md-8">
+              <div class="card-body">
+                <span class="badge bg-success">Origen</span>
+                <h5 class="card-title mt-2">El café de Cusco: por qué es tan especial</h5>
+                <p class="card-text small text-muted">La altura, el clima y el cariño de las familias cafetaleras hacen que el café cusqueño tenga ese sabor que tanto nos gusta.</p>
+                <p class="card-text"><small class="text-muted"><i class="bi bi-calendar"></i> 02 de diciembre 2026 - Por Diego Quispe</small></p>
+                <a href="#" class="btn btn-cafe btn-sm">Leer más</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD HORIZONTAL 3 -->
+        <div class="card mb-4 shadow-sm">
+          <div class="row g-0">
+            <div class="col-md-4">
+              <img src="img/blog3.jpg" class="img-fluid rounded-start img-blog" alt="Tips">
+            </div>
+            <div class="col-md-8">
+              <div class="card-body">
+                <span class="badge bg-primary">Tips</span>
+                <h5 class="card-title mt-2">5 errores que hacen que tu café salga amargo</h5>
+                <p class="card-text small text-muted">El agua muy caliente, la molienda incorrecta, el café guardado... Te contamos los errores más comunes y cómo evitarlos.</p>
+                <p class="card-text"><small class="text-muted"><i class="bi bi-calendar"></i> 25 de noviembre 2026 - Por Sofía Mendoza</small></p>
+                <a href="#" class="btn btn-cafe btn-sm">Leer más</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- ============ COLUMNA DERECHA: SIDEBAR ============ -->
+      <!-- col-lg-4 = parte chiquita a la derecha -->
+      <div class="col-lg-4">
+        <!-- Caja de temas -->
+        <div class="card shadow-sm p-4 mb-4">
+          <h5 class="fw-bold"><i class="bi bi-tags-fill"></i> Temas</h5>
+          <p class="small text-muted">Filtra por lo que más te interese:</p>
+          <!-- Botones de temas - Sidebar -->
+          <div class="d-grid gap-2">
+            <button class="btn btn-outline-secondary btn-sm text-start"><i class="bi bi-cup-hot"></i> Guías de preparación</button>
+            <button class="btn btn-outline-secondary btn-sm text-start"><i class="bi bi-geo-alt"></i> Origen y productores</button>
+            <button class="btn btn-outline-secondary btn-sm text-start"><i class="bi bi-lightbulb"></i> Tips y trucos</button>
+            <button class="btn btn-outline-secondary btn-sm text-start"><i class="bi bi-heart"></i> Historias de la casa</button>
+          </div>
+        </div>
+
+        <!-- Caja de suscripción -->
+        <div class="card bg-azul text-white shadow-sm p-4 text-center">
+          <h5 class="fw-bold">¿Quieres más tips?</h5>
+          <p class="small">Suscríbete y te mandamos 1 correo al mes con recetas y promos.</p>
+          <input type="email" class="form-control mb-2" placeholder="Tu correo">
+          <button class="btn btn-warning w-100 fw-bold">Suscribirme</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="bg-cafe text-white text-center py-4">
+    <p class="mb-1"><i class="bi bi-cup-hot-fill"></i> Café Aroma Andino - Lima, Perú</p>
+    <p class="mb-0 small">© 2026 Café Aroma Andino. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

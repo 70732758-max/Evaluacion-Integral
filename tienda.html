@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tienda - Café Aroma Andino</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <!-- NAVBAR igual que en las otras -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">
+        <i class="bi bi-cup-hot-fill text-danger"></i> Aroma Andino
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menuPrincipal">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+          <li class="nav-item"><a class="nav-link active fw-bold" href="tienda.html">Tienda</a></li>
+          <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+          <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+          <li class="nav-item"><a class="nav-link" href="noticias.html">Noticias</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- TÍTULO -->
+  <section class="container text-center py-4">
+    <h1 class="fw-bold">TIENDA</h1>
+    <p class="text-muted">Elige tu café favorito y recíbelo fresco en tu casa.</p>
+  </section>
+
+  <div class="container pb-5">
+
+    <!-- ============ TABS - 2 PESTAÑAS ============ -->
+    <!-- nav-tabs = pestañitas arriba -->
+    <ul class="nav nav-tabs justify-content-center mb-4" id="tabsTienda" role="tablist">
+      <li class="nav-item" role="presentation">
+        <!-- active = la primera que se muestra -->
+        <button class="nav-link active" id="granos-tab" data-bs-toggle="tab" data-bs-target="#granos" type="button">Café en grano</button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" id="bebidas-tab" data-bs-toggle="tab" data-bs-target="#bebidas" type="button">Bebidas y complementos</button>
+      </li>
+    </ul>
+
+    <div class="tab-content" id="tabsTiendaContent">
+
+      <!-- ============ TAB 1: CAFÉ EN GRANO - Grilla de 3 columnas ============ -->
+      <div class="tab-pane fade show active" id="granos" role="tabpanel">
+        <div class="row row-cols-1 row-cols-md-3 g-4">
+
+          <!-- PRODUCTO 1 -->
+          <div class="col">
+            <div class="card h-100 shadow-sm">
+              <img src="img/tienda1.jpg" class="card-img-top img-fluid img-tienda" alt="Café Clásico">
+              <div class="card-body text-center">
+                <h5 class="card-title">Café Clásico Andino 250g</h5>
+                <p class="card-text small text-muted">Suave, con notas a chocolate.</p>
+                <p class="fw-bold">S/ 28.00</p>
+                <!-- TOOLTIP: al pasar el mouse sale un mensajito -->
+                <button class="btn btn-cafe btn-sm" data-bs-toggle="tooltip" data-bs-title="Agregar al carrito">Agregar</button>
+                <!-- POPOVER: al hacer click sale info extra -->
+                <button class="btn btn-outline-secondary btn-sm" data-bs-toggle="popover" data-bs-title="¿Cómo se prepara?" data-bs-content="Usa 2 cucharadas por taza. Agua a 92°, no hirviendo, para que no salga amargo.">Info</button>
+                <!-- MODAL: abre la ventanita de detalle -->
+                <button class="btn btn-outline-primary btn-sm" data-bs-toggle="modal" data-bs-target="#modalProducto">Ver detalle</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- PRODUCTO 2 -->
+          <div class="col">
+            <div class="card h-100 shadow-sm">
+              <img src="img/tienda2.jpg" class="card-img-top img-fluid img-tienda" alt="Café Premium">
+              <div class="card-body text-center">
+                <h5 class="card-title">Café Premium Cusco 250g</h5>
+                <p class="card-text small text-muted">Intenso, con notas frutales.</p>
+                <p class="fw-bold">S/ 38.00</p>
+                <button class="btn btn-cafe btn-sm" data-bs-toggle="tooltip" data-bs-title="Agregar al carrito">Agregar</button>
+                <button class="btn btn-outline-secondary btn-sm" data-bs-toggle="popover" data-bs-title="¿Cómo se prepara?" data-bs-content="Ideal para prensa francesa o V60. Molienda media.">Info</button>
+                <button class="btn btn-outline-primary btn-sm" data-bs-toggle="modal" data-bs-target="#modalProducto">Ver detalle</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- PRODUCTO 3 -->
+          <div class="col">
+            <div class="card h-100 shadow-sm">
+              <img src="img/tienda3.jpg" class="card-img-top img-fluid img-tienda" alt="Pack Degustación">
+              <div class="card-body text-center">
+                <h5 class="card-title">Pack Degustación x3</h5>
+                <p class="card-text small text-muted">3 orígenes distintos para probar.</p>
+                <p class="fw-bold">S/ 65.00</p>
+                <button class="btn btn-cafe btn-sm" data-bs-toggle="tooltip" data-bs-title="Agregar al carrito">Agregar</button>
+                <button class="btn btn-outline-secondary btn-sm" data-bs-toggle="popover" data-bs-title="¿Qué incluye?" data-bs-content="Incluye Clásico, Premium y un origen sorpresa del mes.">Info</button>
+                <button class="btn btn-outline-primary btn-sm" data-bs-toggle="modal" data-bs-target="#modalProducto">Ver detalle</button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- ============ TAB 2: BEBIDAS ============ -->
+      <div class="tab-pane fade" id="bebidas" role="tabpanel">
+        <div class="row row-cols-1 row-cols-md-3 g-4">
+          <div class="col">
+            <div class="card h-100 shadow-sm">
+              <img src="img/expreso andino.jpg" class="card-img-top img-fluid img-tienda" alt="Espresso">
+              <div class="card-body text-center">
+                <h5 class="card-title">Espresso Andino</h5>
+                <p class="card-text small text-muted">Intenso y aromático.</p>
+                <p class="fw-bold">S/ 8.00</p>
+                <button class="btn btn-cafe btn-sm" data-bs-toggle="tooltip" data-bs-title="Agregar al carrito">Agregar</button>
+                <button class="btn btn-outline-secondary btn-sm" data-bs-toggle="popover" data-bs-title="Info" data-bs-content="Se prepara al momento en barra.">Info</button>
+                <button class="btn btn-outline-primary btn-sm" data-bs-toggle="modal" data-bs-target="#modalProducto">Ver detalle</button>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card h-100 shadow-sm">
+              <img src="img/2index.jpg" class="card-img-top img-fluid img-tienda" alt="Cappuccino">
+              <div class="card-body text-center">
+                <h5 class="card-title">Cappuccino Clásico</h5>
+                <p class="card-text small text-muted">Suave, cremoso, con arte latte.</p>
+                <p class="fw-bold">S/ 12.00</p>
+                <button class="btn btn-cafe btn-sm" data-bs-toggle="tooltip" data-bs-title="Agregar al carrito">Agregar</button>
+                <button class="btn btn-outline-secondary btn-sm" data-bs-toggle="popover" data-bs-title="Info" data-bs-content="Leche fresca y espresso doble.">Info</button>
+                <button class="btn btn-outline-primary btn-sm" data-bs-toggle="modal" data-bs-target="#modalProducto">Ver detalle</button>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card h-100 shadow-sm">
+              <img src="img/tienda4.jpg" class="card-img-top img-fluid img-tienda" alt="Café frío">
+              <div class="card-body text-center">
+                <h5 class="card-title">Café Frío Cold Brew</h5>
+                <p class="card-text small text-muted">Refrescante, ideal para verano.</p>
+                <p class="fw-bold">S/ 14.00</p>
+                <button class="btn btn-cafe btn-sm" data-bs-toggle="tooltip" data-bs-title="Agregar al carrito">Agregar</button>
+                <button class="btn btn-outline-secondary btn-sm" data-bs-toggle="popover" data-bs-title="Info" data-bs-content="Se deja reposar 12 horas en frío.">Info</button>
+                <button class="btn btn-outline-primary btn-sm" data-bs-toggle="modal" data-bs-target="#modalProducto">Ver detalle</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ============ MODAL DE PRODUCTO ============ -->
+  <!-- Ventanita que se abre cuando le das a Ver detalle -->
+  <div class="modal fade" id="modalProducto" tabindex="-1">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Café Clásico Andino 250g</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <img src="https://images.unsplash.com/photo-1611854779393-1b2da9d400fe?w=600" class="img-fluid rounded mb-3" alt="Café">
+          <p>Café 100% arábica de Cusco. Tostado semanal en lotes pequeños. Notas a chocolate y panela.</p>
+          <p class="fw-bold">Precio: S/ 28.00 - Stock disponible</p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+          <button type="button" class="btn btn-cafe">Agregar al carrito</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="bg-cafe text-white text-center py-4">
+    <p class="mb-1"><i class="bi bi-cup-hot-fill"></i> Café Aroma Andino - Lima, Perú</p>
+    <p class="mb-0 small">© 2026 Café Aroma Andino. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Noticias - Café Aroma Andino</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <!-- NAVBAR igual que en las otras -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">
+        <i class="bi bi-cup-hot-fill text-danger"></i> Aroma Andino
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menuPrincipal">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+          <li class="nav-item"><a class="nav-link" href="tienda.html">Tienda</a></li>
+          <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+          <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+          <li class="nav-item"><a class="nav-link active fw-bold" href="noticias.html">Noticias</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- TÍTULO -->
+  <section class="container text-center py-4">
+    <h1 class="fw-bold">NOTICIAS</h1>
+    <p class="text-muted">Entérate de todo lo nuevo, promos y avisos importantes de la casa.</p>
+  </section>
+
+  <div class="container pb-5">
+
+    <!-- ============ TABS CON ALERTAS ============ -->
+    <!-- 4 pestañas: Todas / Éxito / Crítico / Aviso -->
+    <ul class="nav nav-tabs justify-content-center mb-4" id="tabsNoticias" role="tablist">
+      <li class="nav-item">
+        <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#todas" type="button">Todas</button>
+      </li>
+      <li class="nav-item">
+        <button class="nav-link" data-bs-toggle="tab" data-bs-target="#exito" type="button">Éxito</button>
+      </li>
+      <li class="nav-item">
+        <button class="nav-link" data-bs-toggle="tab" data-bs-target="#critico" type="button">Crítico</button>
+      </li>
+      <li class="nav-item">
+        <button class="nav-link" data-bs-toggle="tab" data-bs-target="#aviso" type="button">Aviso</button>
+      </li>
+    </ul>
+
+    <div class="tab-content">
+
+      <!-- TAB 1: TODAS -->
+      <div class="tab-pane fade show active" id="todas">
+        <!-- Alerta de Éxito - verde -->
+        <div class="alert alert-success">
+          <i class="bi bi-check-circle-fill"></i> <strong>¡Éxito!</strong> Abrimos nuestro segundo local en Miraflores. ¡Ven a conocerlo!
+        </div>
+        <!-- Alerta Crítica - roja -->
+        <div class="alert alert-danger">
+          <i class="bi bi-exclamation-triangle-fill"></i> <strong>Crítico:</strong> Este domingo 21 cerramos temprano por mantenimiento, hasta las 12 pm.
+        </div>
+        <!-- Alerta de Aviso - amarilla -->
+        <div class="alert alert-warning">
+          <i class="bi bi-info-circle-fill"></i> <strong>Aviso:</strong> La promo Combo Mañanero termina este viernes. Aprovecha.
+        </div>
+      </div>
+
+      <!-- TAB 2: ÉXITO -->
+      <div class="tab-pane fade" id="exito">
+        <div class="alert alert-success">
+          <i class="bi bi-check-circle-fill"></i> <strong>¡Éxito!</strong> Abrimos nuestro segundo local en Miraflores. ¡Ven a conocerlo!
+        </div>
+        <div class="alert alert-success">
+          <i class="bi bi-trophy-fill"></i> <strong>¡Ganamos!</strong> Nuestro Café Premium Cusco ganó el premio a Mejor Café de la región.
+        </div>
+      </div>
+
+      <!-- TAB 3: CRÍTICO -->
+      <div class="tab-pane fade" id="critico">
+        <div class="alert alert-danger">
+          <i class="bi bi-exclamation-triangle-fill"></i> <strong>Crítico:</strong> Este domingo 21 cerramos temprano por mantenimiento, hasta las 12 pm.
+        </div>
+        <div class="alert alert-danger">
+          <i class="bi bi-truck"></i> <strong>Crítico:</strong> Los envíos a provincias se demorarán 1 día extra por lluvias en la carretera.
+        </div>
+      </div>
+
+      <!-- TAB 4: AVISO -->
+      <div class="tab-pane fade" id="aviso">
+        <div class="alert alert-warning">
+          <i class="bi bi-info-circle-fill"></i> <strong>Aviso:</strong> La promo Combo Mañanero termina este viernes. Aprovecha.
+        </div>
+        <div class="alert alert-warning">
+          <i class="bi bi-clock"></i> <strong>Aviso:</strong> En feriados atendemos con horario de domingo, de 8 am a 2 pm.
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ============ ACCORDION - Preguntas / Detalles ============ -->
+    <h4 class="fw-bold mt-5 mb-3 text-center">Detalles de nuestras noticias</h4>
+
+    <!-- accordion = cajitas que se abren y cierran, solo una a la vez -->
+    <div class="accordion" id="accordionNoticias">
+
+      <!-- Item 1 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#noticia1">
+            ¿Dónde queda el nuevo local de Miraflores?
+          </button>
+        </h2>
+        <!-- show = este es el primero que sale abierto -->
+        <div id="noticia1" class="accordion-collapse collapse show" data-bs-parent="#accordionNoticias">
+          <div class="accordion-body">
+            Queda en Av. Larco 123, a 2 cuadras del Parque Kennedy. Tenemos terraza, wifi gratis y zona para trabajar tranquilo.
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 2 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#noticia2">
+            ¿Hasta cuándo dura la promo Combo Mañanero?
+          </button>
+        </h2>
+        <div id="noticia2" class="accordion-collapse collapse" data-bs-parent="#accordionNoticias">
+          <div class="accordion-body">
+            Hasta este viernes. Puedes pedirlo en Personal, Dúo o Familiar. Incluye espresso doble o filtrado + pan artesanal.
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 3 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#noticia3">
+            ¿Qué pasa con los pedidos si hay demora por lluvias?
+          </button>
+        </h2>
+        <div id="noticia3" class="accordion-collapse collapse" data-bs-parent="#accordionNoticias">
+          <div class="accordion-body">
+            No te preocupes, te avisamos por WhatsApp y por correo si tu pedido se demora 1 día más. No se te cobra envío extra.
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="bg-cafe text-white text-center py-4">
+    <p class="mb-1"><i class="bi bi-cup-hot-fill"></i> Café Aroma Andino - Lima, Perú</p>
+    <p class="mb-0 small">© 2026 Café Aroma Andino. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

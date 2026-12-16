@@ -1,0 +1,72 @@
+
+/* Marrón para navbar y footer del index */
+.bg-cafe {
+  background-color: #5C3D2E;
+}
+.btn-cafe {
+  background-color: #5C3D2E;
+  color: white;
+  border: none;
+}
+.btn-cafe:hover {
+  background-color: #7A5238;
+  color: white;
+}
+.text-cafe {
+  color: #5C3D2E;
+}
+
+/* Azul oscuro de la promo del index y footer de nosotros */
+.bg-azul {
+  background-color: #0A1931;
+}
+
+/* ===== INDEX ===== */
+/* Foto grande del inicio */
+.img-hero {
+  height: 420px;
+  object-fit: cover;
+  width: 100%;
+}
+
+/* Fotos de FAVORITOS DE LA CASA  */
+/* Con esto las 3 fotos quedan EXACTAMENTE del mismo tamaño */
+.img-favorito {
+  height: 260px ;
+  width: 100% ;
+  object-fit: cover ;
+  display: block;
+}
+
+/* Para que las cards no se estiren raro */
+.card {
+  overflow: hidden;
+}
+
+/* ===== NOSOTROS ===== */
+/* Fotos redondas del equipo */
+.img-equipo {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+}
+
+/* Menú lateral de nosotros cuando está activo */
+#menuLateral .active {
+  background-color: #0d6efd;
+  border-color: #0d6efd;
+  color: white;
+}
+/* Fotos de tienda, todas del mismo tamaño */
+.img-tienda {
+  height: 240px ;
+  width: 100% ;
+  object-fit: cover ;
+}
+/* Fotos de blog horizontal, para que no salgan estiradas */
+.img-blog {
+  height: 100% ;
+  min-height: 210px;
+  object-fit: cover;
+  width: 100%;
+}
